@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TitanGym</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/bootstrap.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cookie&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="position-relative">
+    <!-- header -->
+    <nav class="navbar navbar-expand-lg p-3 bg-white shadow fixed-top">
+        <div class="container-fluid">
+
+            <div class="navbar-brand d-flex align-items-center border-2 border-secondary border-end logo-detail pe-3"
+                href="#">
+                <img src="images/logo.png" class="me-3" width="80" height="80" alt="">
+                <h2 class="logo mb-0 "><span class="MainFrColor logo">Titan</span>Gym</h2>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Programs</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Training Plans
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item " href="#">Strength Training</a></li>
+                            <li><a class="dropdown-item" href="#">Weight Loss</a></li>
+                            <li><a class="dropdown-item" href="#">Muscle Building</a></li>
+                            <li><a class="dropdown-item" href="#">Cardio Programs</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Nutrition Guides</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Coaches</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Membership</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact Us</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2 focus-ring focus-ring-light" type="search" placeholder="Search"
+                        aria-label="Search" />
+                    <button class="btn btn-outline-success text-white bg-secondary me-2" type="submit">Search</button>
+                    <button class="btn border-2 border-secondary text-secondary-emphasis btn-show-model" type="button"
+                        data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        Login
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow-lg p-3">
+                <div class="modal-header border-0">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Log in</h1>
+                    <button type="button" class="btn-close " data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-floating mb-3">
+                        <input type="email" class="form-control  focus-ring focus-ring-light" id="floatingInput"
+                            placeholder="name@example.com">
+                        <label for="floatingInput">Email address</label>
+                    </div>
+                    <div class="form-floating mb-2">
+                        <input type="password" class="form-control focus-ring focus-ring-light " id="floatingPassword"
+                            placeholder="Password">
+                        <label for="floatingPassword">Password</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+                        <label class="form-check-label" for="checkChecked">
+                            Remember me
+                        </label>
+                    </div>
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-primary w-100 btn-login text-uppercase MainBgColor">Sign
+                        in</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- main -->
+    <div id="carouselExampleCaptions" class="carousel slide" style="height: 100vh;">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <div class="d-block h-100 position-relative">
+                    <img src="images/gym1.jpg" class="w-100" alt="...">
+                    <div class="overlay"></div>
+                </div>
+
+                <div class="carousel-caption container ">
+                    <h2 class="fs-1">Unleash Your Inner Strength</h2>
+                    <p>Push your limits and discover what your body is truly capable of. Your transformation starts
+                        today.
+                    </p>
+                    <button type="button" class="btn btn-success">Join Now</button>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <div class="d-block h-100 position-relative">
+                    <img src="images/gym2.avif" class="w-100" alt="...">
+                    <div class="overlay"></div>
+                </div>
+
+                <div class="carousel-caption container">
+                    <h2 class="fs-1">Train Hard, Become Stronger</h2>
+                    <p>Every rep, every set, every drop of sweat brings you one step closer to your goals.</p>
+                    <button type="button" class="btn btn-success">Start Training</button>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <div class="d-block h-100 position-relative">
+                    <img src="images/gym3.jpg" class="w-100" alt="...">
+                    <div class="overlay"></div>
+                </div>
+
+                <div class="carousel-caption container">
+                    <h2 class="fs-1">Build. Transform. Repeat.</h2>
+                    <p>Consistency is the key. Commit to your fitness journey and achieve the body you deserve.</p>
+                    <button type="button" class="btn btn-success">Get Started</button>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev d-none d-sm-block" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next d-none d-sm-block" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+    <ul class="links-media  position-fixed top-50 end-0  ">
+        <li><a href="#"><i class="fa-brands fa-square-facebook"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-square-whatsapp"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-square-twitter"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+
+    </ul>
+    <!-- welcome -->
+    <section class="welcome-sec container container-sm container-xl p-5 text-center  shadow p-3 mb-5 mt-5 rounded">
+        <h2 class="fs-1">Welcome to TitanGym</h2>
+
+        <p style="letter-spacing: 1px;" class="lh-lg">
+            Step into a world built for strength, discipline, and transformation.
+            Whether you're just starting your fitness journey or pushing toward advanced goals,
+            we provide the environment, trainers, and motivation you need.
+            Experience a gym where progress is constant, support is real,
+            and every workout brings you closer to the best version of yourself.
+        </p>
+
+        <button type="button" class="btn btn-welcome">Learn More</button>
+    </section>
+
+    <hr>
+    <section class="container-fluid text-center p-5 mb-4 mt-4 bg-body-tertiary rounded">
+        <h2 class="fs-1">Our Top Fitness Features</h2>
+    </section>
+
+    <div class="accordion container-fluid" id="accordionExample">
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button focus-ring focus-ring-light collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                    aria-controls="collapseOne">
+                    Personal Training
+                </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse " data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>One-on-one training with certified experts.</strong>
+                    Our trainers guide you through customized workout plans, correct your form, and help you achieve
+                    your
+                    goals safely and efficiently.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button focus-ring focus-ring-light collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                    aria-controls="collapseTwo">
+                    Body Transformation Programs
+                </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>Structured plans built for real progress.</strong>
+                    Whether your goal is fat loss or muscle growth, our programs include nutrition guidance, weekly
+                    check-ins, and performance tracking.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button focus-ring focus-ring-light collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                    aria-controls="collapseThree">
+                    State-of-the-Art Equipment
+                </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <strong>Modern machines for every training style.</strong>
+                    Our gym features advanced equipment designed to support strength, endurance, and functional workouts
+                    in
+                    a motivating environment.
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <hr>
+    <!-- Modal -->
+    <div class="modal fade" id="MessageCopiedModel" tabindex="-1" aria-labelledby="MessageCopiedModelLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class=" logo mb-0 " id="MessageCopiedModelLabel"><span class="MainFrColor logo">Titan</span>Gym
+                    </h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center lh-lg">
+                    <p class="mb-3 text-start">Your journey with TitanGym starts now — stay strong and keep pushing
+                        forward.</p>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="welcome-sec container container-sm container-xl p-5 shadow p-3 mb-5 mt-5 rounded">
+        <h2 class="fs-1 mb-5 text-center">Our Services</h2>
+
+        <div class="cards-style row  gap-5">
+
+
+            <div class=" col  d-flex flex-column gap-3 shadow p-4">
+                <h2 class="fs-3 m-0"
+                    style="text-transform: capitalize; letter-spacing: 2px; font-size: 19px !important;">
+                    Personalized Training
+                </h2>
+                <h5 class="m-0 fs-6" style="color: gray;">
+                    Custom workout plans built to match your goals.
+                    <span>
+                        <a href=""
+                            class="link-success link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">
+                            Join Now
+                        </a>
+                    </span>
+                </h5>
+
+                <div class="form-floating">
+                    <textarea class="form-control focus-ring focus-ring-light" style="height: 250px;"
+                        placeholder="Write something..." id="floatingTextarea"></textarea>
+                    <label for="floatingTextarea">Notes</label>
+                </div>
+
+                <button type="button" class="btn btn-welcome" data-bs-toggle="modal"
+                    data-bs-target="#MessageCopiedModel">Start Now</button>
+            </div>
+
+            <div class=" col  d-flex flex-column gap-3 shadow p-4 ">
+                <h2 class="fs-3 m-0"
+                    style="text-transform: capitalize; letter-spacing: 2px; font-size: 19px !important;">
+                    Nutrition Coaching
+                </h2>
+                <h5 class="m-0 fs-6" style="color: gray;">
+                    Expert nutrition tips to support your progress.
+                    <span>
+                        <a href=""
+                            class="link-success link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">
+                            Learn More
+                        </a>
+                    </span>
+                </h5>
+
+                <div class="form-floating">
+                    <textarea class="form-control focus-ring focus-ring-light" style="height: 250px;"
+                        placeholder="Write something..." id="floatingTextarea"></textarea>
+                    <label for="floatingTextarea">Notes</label>
+                </div>
+
+                <button type="button" class="btn btn-welcome" data-bs-toggle="modal"
+                    data-bs-target="#MessageCopiedModel">Start
+                    Now</button>
+            </div>
+
+            <div class=" col  d-flex flex-column gap-3 shadow p-4 ">
+                <h2 class="fs-3 m-0"
+                    style="text-transform: capitalize; letter-spacing: 2px; font-size: 19px !important;">
+                    Modern Gym Equipment
+                </h2>
+                <h5 class="m-0 fs-6" style="color: gray;">
+                    Train with high-performance, modern machines.
+                    <span>
+                        <a href=""
+                            class="link-success link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">
+                            Explore
+                        </a>
+                    </span>
+                </h5>
+
+                <div class="form-floating">
+                    <textarea class="form-control focus-ring focus-ring-light" style="height: 250px;"
+                        placeholder="Write something..." id="floatingTextarea"></textarea>
+                    <label for="floatingTextarea">Notes</label>
+                </div>
+
+                <button type="button" class="btn btn-welcome" data-bs-toggle="modal"
+                    data-bs-target="#MessageCopiedModel">Start
+                    Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="image-sec">
+        <div class="overlay"></div>
+
+    </div>
+    <section class="ManyCards">
+        <div class="container-fluid text-center p-5 mb-4 mt-4 bg-body-tertiary rounded">
+            <h2 class="fs-1">Popular Programs in Our Gym</h2>
+        </div>
+
+        <div class="container mb-4 mt-4">
+
+
+            <div class="row justify-content-center">
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-3">
+                    <div class="card d-flex flex-column gap-3 shadow p-3">
+                        <img src="images/car1.jpg" style="height: 250px;" class="card-img-top"
+                            alt="Athlete lifting heavy barbell during a strength training session">
+                        <div class="card-body text-end">
+                            <h5 class="card-title text-start">Strength Training</h5>
+                            <p class="card-text text-start">
+                                Build power and muscle mass through guided weightlifting exercises focused on improving
+                                strength and endurance.
+                            </p>
+                            <button type="button" class="btn btn-welcome position-relative z-3">Show</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-3">
+                    <div class="card d-flex flex-column gap-3 shadow p-3">
+                        <img src="images/car2.jpg" style="height: 250px;" class="card-img-top"
+                            alt="Person running on treadmill during an intense cardio workout">
+                        <div class="card-body text-end">
+                            <h5 class="card-title text-start">Cardio Workout</h5>
+                            <p class="card-text text-start">
+                                Improve stamina and burn fat with dynamic cardio routines including running, cycling,
+                                and
+                                full-body movements.
+                            </p>
+                            <button type="button" class="btn btn-welcome position-relative z-3">Show</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-3">
+                    <div class="card d-flex flex-column gap-3 shadow p-3">
+                        <img src="images/car3.avif" style="height: 250px;" class="card-img-top"
+                            alt="Group fitness class exercising together with a professional trainer">
+                        <div class="card-body text-end">
+                            <h5 class="card-title text-start">Fitness Classes</h5>
+                            <p class="card-text text-start">
+                                Enjoy energizing group sessions designed to enhance flexibility, balance, and overall
+                                physical performance.
+                            </p>
+                            <button type="button" class="btn btn-welcome position-relative z-3">Show</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="row justify-content-center">
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-3">
+                    <div class="card d-flex flex-column gap-3 shadow p-3">
+                        <img src="images/car4.jpg" style="height: 250px;" class="card-img-top"
+                            alt="Focused gym member performing barbell workouts">
+                        <div class="card-body text-end">
+                            <h5 class="card-title text-start">Power Lifting</h5>
+                            <p class="card-text text-start">
+                                Focus on maximum strength with heavy lifts including squats, deadlifts, and bench press
+                                under expert supervision.
+                            </p>
+                            <button type="button" class="btn btn-welcome position-relative z-3">Show</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-3">
+                    <div class="card d-flex flex-column gap-3 shadow p-3">
+                        <img src="images/car5.jpg" style="height: 250px;" class="card-img-top"
+                            alt="Athlete cycling for intense cardio endurance training">
+                        <div class="card-body text-end">
+                            <h5 class="card-title text-start">Cycling Session</h5>
+                            <p class="card-text text-start">
+                                High-energy indoor cycling workouts that improve cardio health and increase calorie burn
+                                rapidly.
+                            </p>
+                            <button type="button" class="btn btn-welcome position-relative z-3">Show</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-3">
+                    <div class="card d-flex flex-column gap-3 shadow p-3">
+                        <img src="images/car6.avif" style="height: 250px;" class="card-img-top"
+                            alt="People joining an organized full-body training class">
+                        <div class="card-body text-end">
+                            <h5 class="card-title text-start">Full Body Training</h5>
+                            <p class="card-text text-start">
+                                Achieve full-body conditioning with balanced exercises targeting strength, agility, and
+                                flexibility.
+                            </p>
+                            <button type="button" class="btn btn-welcome position-relative z-3">Show</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="row justify-content-center">
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-3">
+                    <div class="card d-flex flex-column gap-3 shadow p-3">
+                        <img src="images/car7.jpg" style="height: 250px;" class="card-img-top"
+                            alt="Gym athlete performing advanced weight training technique">
+                        <div class="card-body text-end">
+                            <h5 class="card-title text-start">Advanced Weightlifting</h5>
+                            <p class="card-text text-start">
+                                Professional-level lifting programs designed for athletes looking to maximize
+                                performance
+                                and muscle growth.
+                            </p>
+                            <button type="button" class="btn btn-welcome position-relative z-3">Show</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-3">
+                    <div class="card d-flex flex-column gap-3 shadow p-3">
+                        <img src="images/car8.jpg" style="height: 250px;" class="card-img-top"
+                            alt="Athlete performing high-intensity treadmill cardio routine">
+                        <div class="card-body text-end">
+                            <h5 class="card-title text-start">HIIT Cardio</h5>
+                            <p class="card-text text-start">
+                                Short and intense intervals combining fast movement and controlled recovery for maximum
+                                fat
+                                burning.
+                            </p>
+                            <button type="button" class="btn btn-welcome position-relative z-3">Show</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <div class="image-sec im2">
+        <div class="overlay"></div>
+
+    </div>
+    <section class="Thanks bg-body-tertiary p-5  ">
+        <div class="container-fluid text-center  bg-body-tertiary rounded">
+            <h2 class="fs-1">Meet Our Coaches</h2>
+        </div>
+        <div class="container ">
+
+            <div class="row justify-content-center m-auto">
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-4">
+                    <div class="card d-flex flex-column gap-3 shadow p-3 crd-img1">
+                        <div class="overlay z-1"></div>
+                        <div class="z-3">
+                            <h2 class="fs-6 text-capitalize fst-italic">Strength Coach</h2>
+                            <p>⏳ 10 Years Experience</p>
+                            <img class="border border-2 border-light rounded-5 mb-3" height="150" src="images/man1s.jpg"
+                                alt="Coach demonstrating proper weightlifting technique">
+                            <h5 class="fs-6 mb-1">Trainer. Ahmed Samir</h5>
+                            <p class="mb-0 fst-italic" style="color: #b7b6b6; font-weight: 500;">Strength & Powerlifting
+                                Coach</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-4">
+                    <div class="card d-flex flex-column gap-3 shadow p-3 crd-img2">
+                        <div class="overlay z-1"></div>
+                        <div class="z-3">
+                            <h2 class="fs-6 text-capitalize fst-italic">Cardio & Endurance Coach</h2>
+                            <p>⏳ 8 Years Experience</p>
+                            <img class="border border-2 border-light rounded-5 mb-3" height="150" src="images/man2s.jpg"
+                                alt="Coach leading a high-intensity cardio session">
+                            <h5 class="fs-6 mb-1">Trainer. Sara Mahmoud</h5>
+                            <p class="mb-0 fst-italic" style="color: #b7b6b6; font-weight: 500;">Cardio & Endurance
+                                Specialist</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12 col-md-6 col-lg-4 p-4">
+                    <div class="card d-flex flex-column gap-3 shadow p-3 crd-img3">
+                        <div class="overlay z-1"></div>
+                        <div class="z-3">
+                            <h2 class="fs-6 text-capitalize fst-italic">Fitness & Flexibility Coach</h2>
+                            <p>⏳ 7 Years Experience</p>
+                            <img class="border border-2 border-light rounded-5 mb-3" height="150"
+                                src="images/man3s.avif" alt="Coach guiding a group through stretching exercises">
+                            <h5 class="fs-6 mb-1">Trainer. Ali Hassan</h5>
+                            <p class="mb-0 fst-italic" style="color: #b7b6b6; font-weight: 500;">Flexibility & Group
+                                Fitness
+                                Coach</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="news ">
+        <div class="container-fluid text-center mb-5 rounded">
+            <h2 class="fs-1">Gym News & Podcast</h2>
+        </div>
+
+        <div class="container-fluid container-md">
+
+            <div class="newCard shadow mb-5 bg-body-tertiary rounded">
+                <div class="d-flex flex-column-reverse flex-lg-row">
+                    <div class="col-12 col-lg-8 " style="padding: 40px;">
+                        <h2>TitanGym Podcast: Strength Tips</h2>
+                        <h5>Mon, Jan 13th 2026</h5>
+
+                        <p>
+                            Join us as we dive into strength training tips with our expert coaches. Learn the correct
+                            form,
+                            how to maximize your lifts safely, and discover routines that help you build muscle and
+                            power
+                            efficiently. Perfect for beginners and advanced athletes alike.
+                        </p>
+
+                        <div class="d-flex flex-column flex-sm-row gap-3">
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-solid fa-podcast me-2"></i>
+                                Podcast
+                            </button>
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-regular fa-clock me-2"></i>
+                                35 mins
+                            </button>
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-solid fa-play me-2"></i>
+                                Play Episode
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 p-0">
+                        <img src="images/new1.jpg" class="w-100 h-100"
+                            style="clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%);"
+                            alt="Coach demonstrating weightlifting techniques in gym">
+                    </div>
+                </div>
+            </div>
+
+            <div class="newCard shadow mb-5 bg-body-tertiary rounded">
+                <div class="d-flex flex-column-reverse flex-lg-row-reverse">
+                    <div class="col-12 col-lg-8" style="padding: 40px;">
+                        <h2>TitanGym Podcast: Cardio & Endurance</h2>
+                        <h5>Tue, Jan 14th 2026</h5>
+
+                        <p>
+                            Explore cardio strategies with our trainers to improve stamina, burn fat, and boost energy.
+                            Learn about high-intensity intervals, proper running techniques, and how to integrate cardio
+                            into your weekly routine for maximum results.
+                        </p>
+
+                        <div class="d-flex flex-column flex-sm-row gap-3">
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-solid fa-podcast me-2"></i>
+                                Podcast
+                            </button>
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-regular fa-clock me-2"></i>
+                                40 mins
+                            </button>
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-solid fa-play me-2"></i>
+                                Play Episode
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 p-0">
+                        <img src="images/new2.jpg" class="w-100 h-100"
+                            style="clip-path: polygon(0 0, 100% 0, 80% 100%, 0 100%);"
+                            alt="Coach guiding trainee through cardio exercises in gym">
+                    </div>
+                </div>
+            </div>
+
+            <div class="newCard shadow mb-5 bg-body-tertiary rounded">
+                <div class="d-flex flex-column-reverse flex-lg-row">
+                    <div class="col-12 col-lg-8" style="padding: 40px;">
+                        <h2>TitanGym Podcast: Full Body Workout</h2>
+                        <h5>Wed, Jan 15th 2026</h5>
+
+                        <p>
+                            Get the best tips for a balanced full-body workout. Our coaches explain exercises that
+                            strengthen every major muscle group, improve flexibility, and increase endurance to take
+                            your fitness to the next level.
+                        </p>
+
+                        <div class="d-flex flex-column flex-sm-row gap-3">
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-solid fa-podcast me-2"></i>
+                                Podcast
+                            </button>
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-regular fa-clock me-2"></i>
+                                45 mins
+                            </button>
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-solid fa-play me-2"></i>
+                                Play Episode
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 p-0">
+                        <img src="images/new3.jpg" class="w-100 h-100"
+                            style="clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%);"
+                            alt="Group training session in gym with full body exercises">
+                    </div>
+                </div>
+            </div>
+
+            <div class="newCard shadow mb-5 bg-body-tertiary rounded">
+                <div class="d-flex flex-column-reverse flex-lg-row-reverse">
+                    <div class="col-12 col-lg-8" style="padding: 40px;">
+                        <h2>TitanGym Podcast: Nutrition & Recovery</h2>
+                        <h5>Thu, Jan 16th 2026</h5>
+
+                        <p>
+                            Learn essential nutrition tips and recovery strategies from our expert coaches. Understand
+                            how diet, hydration, and rest impact performance, muscle growth, and long-term fitness
+                            results.
+                        </p>
+
+                        <div class="d-flex flex-column flex-sm-row gap-3">
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-solid fa-podcast me-2"></i>
+                                Podcast
+                            </button>
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-regular fa-clock me-2"></i>
+                                38 mins
+                            </button>
+
+                            <button type="button" class="btn btn-success position-relative z-3">
+                                <i class="fa-solid fa-play me-2"></i>
+                                Play Episode
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 p-0">
+                        <img src="images/new4.jpg" class="w-100 h-100"
+                            style="clip-path: polygon(0 0, 100% 0, 80% 100%, 0 100%);"
+                            alt="Trainer explaining nutrition and recovery tips to athlete">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="Subscribe container-sm">
+        <div class="d-flex justify-content-evenly flex-wrap gap-3 pb-5 pt-5">
+
+            <div class="d-flex flex-column align-items-center text-center p-4 shadow rounded  gap-3 Subscribe-card">
+                <h2 class="fs-6">Join Us on WhatsApp</h2>
+                <img src="images/whatsapp.png" alt="WhatsApp icon" width="40" height="40">
+                <a href="#"
+                    class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Go
+                    To
+                    link</a>
+            </div>
+
+            <div class="d-flex flex-column align-items-center text-center p-4 shadow rounded gap-3 Subscribe-card">
+                <h2 class="fs-6">Follow Us on Telegram</h2>
+                <img src="images/telegram.png" alt="Telegram icon" width="40" height="40">
+                <a href="#"
+                    class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Go
+                    To
+                    link</a>
+            </div>
+
+            <div class="d-flex flex-column align-items-center text-center p-4 shadow rounded gap-3 Subscribe-card">
+                <h2 class="fs-6">Subscribe on YouTube</h2>
+                <img src="images/youtube.png" alt="YouTube icon" width="40" height="40">
+                <a href="#"
+                    class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Go
+                    To
+                    link</a>
+            </div>
+
+            <div class="d-flex flex-column align-items-center text-center p-4 shadow rounded gap-3 Subscribe-card">
+                <h2 class="fs-6">Follow Us on Instagram</h2>
+                <img src="images/instagram.png" alt="Instagram icon" width="40" height="40">
+                <a href="#"
+                    class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Go
+                    To
+                    link</a>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <footer class="p-4 bg-dark text-white text-center">
+        <hr>
+        <div class="Footer-content  row">
+            <div class="company col-sm-12 col-md-4 ">
+                <img src="images/logo.png" width="150" height="150" alt="TitanGym Logo">
+                <h2 class="text-capitalize md-border-bottom" style="    font-family: 'Cookie';
+    font-size: 48px;">TitanGym</h2>
+                <ul class="list-unstyled">
+                    <li>Tel: +20 123 456 789</li>
+                    <li>Address: Kafr El-Sheikh, Egypt</li>
+                    <li>Email: info@titangym.com</li>
+                </ul>
+            </div>
+            <div class="links col-sm-12 col-md-4">
+                <img src="images/logo.png" width="150" height="150" alt="Links Icon">
+                <h2 class="text-capitalize md-border-bottom" style="    font-family: 'Cookie';
+    font-size: 48px;">Important Links</h2>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="link-light link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Visit Us</a></li>
+                    <li><a href="#" class="link-light link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Take A Look</a></li>
+                    <li><a href="#" class="link-light link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Your Health Is More Important</a></li>
+                 
+                </ul>
+            </div>
+            <div class="vision col-sm-12 col-md-4">
+                <img src="images/logo.png" width="150" height="150" alt="Vision Icon">
+                <h2 class="text-capitalize md-border-bottom" style="    font-family: 'Cookie';
+    font-size: 48px;">Our Vision</h2>
+                <ul class="list-unstyled">
+                    <li>Promote Health & Fitness</li>
+                    <li>Offer Professional Training</li>
+                    <li>Help You Reach Your Best Shape</li>
+                </ul>
+            </div>
+        </div>
+    
+        <hr>
+        <p style="font-size: 25px; font-family: 'Cookie';     color: rgb(130 133 131) !important">
+            © 2026 TitanGym. All Rights Reserved. Designed By Eng. Mohamed Abo-Taleb
+        </p>
+    </footer>
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
